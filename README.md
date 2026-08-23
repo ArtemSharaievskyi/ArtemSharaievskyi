@@ -1,20 +1,22 @@
 # 👋 Hey there! I'm Artem Sharaievskyi
 
-**Full-Stack Developer | Web Engineer | Open Source Enthusiast**
+**Full-Stack Developer | Web Engineer | Linux & Homelab Enthusiast**
 
 ---
 
 ## 🚀 About Me
 
-I'm a passionate full-stack developer focused on building scalable, user-centric web applications. I love crafting seamless user experiences backed by robust backend systems. Whether it's architecting complex systems or debugging tricky edge cases, I'm always up for the challenge.
+I'm a passionate full-stack developer who enjoys building scalable, user-centric web applications and understanding the infrastructure they run on. I focus on modern web development while keeping an eye on reliability, observability and maintainability.
 
-Currently exploring the latest advancements in **modern web development** and **SaaS architecture**.
+Alongside software development, I actively build and maintain a personal homelab where I work with Linux servers, virtualization, Docker, networking, reverse proxies, monitoring, backups and self-hosted services. I'm currently expanding my knowledge in Linux system administration, virtualization, Docker / Docker Compose, networking, monitoring & observability, self-hosted infrastructure and DevOps fundamentals.
 
 ---
 
 ## 💻 Tech Stack
 
 <div align="center">
+
+<!-- Development -->
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -32,9 +34,30 @@ Currently exploring the latest advancements in **modern web development** and **
 
 </div>
 
+<div align="center">
+
+**Infrastructure & Homelab**
+
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Proxmox VE](https://img.shields.io/badge/Proxmox%20VE-FFFFFF?style=for-the-badge&logo=proxmox&logoColor=black)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-263238?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+</div>
+
 ---
 
 ## 📌 Featured Projects
+
+### 🔧 [Proxmox Docker Homelab](https://github.com/ArtemSharaievskyi/proxmox-docker-homelab)
+A self-hosted infrastructure lab built on Proxmox VE and Ubuntu Server, focused on Linux administration, containerization, networking, monitoring and service reliability. The environment runs Docker-based services including Portainer, Uptime Kuma, Prometheus (with Node Exporter), Grafana, Nginx Proxy Manager and Nextcloud with persistent storage, reverse proxying, local HTTPS (private CA), monitoring and backup/recovery workflows.
+
+**Tech:** Proxmox VE • Ubuntu Server • Linux • Docker • Docker Compose • Prometheus • Grafana • Nginx Proxy Manager • Nextcloud • MariaDB • Redis
+
+---
 
 ### 👨‍⚕️ [Praxis System](https://github.com/ArtemSharaievskyi/hausarzt-praxis)
 A comprehensive SaaS platform for project management and team collaboration. Built with Next.js, Prisma, and PostgreSQL with real-time updates and intuitive UI.
@@ -52,7 +75,7 @@ It demonstrates production-ready web development with contemporary tech, combini
 ---
 
 ### 🔧 [Car Service](https://github.com/ArtemSharaievskyi/car-service)
-A full-stack car service web app for booking workshop appointments, browsing auto parts, managing a cart, and checking out with Stripe. Features a complete e-commerce experience integrated with service booking functionality.
+A full-stack car service web app for booking workshop appointments, browsing auto parts, managing a cart, and checking out with Stripe. Features a complete e-commerce experience integrated with several services.
 
 **Tech:** Next.js • JavaScript • Tailwind CSS • Prisma • React • PostgreSQL • Stripe Checkout • Resend • Zod
 
@@ -73,9 +96,9 @@ A full-stack car service web app for booking workshop appointments, browsing aut
 ## 🎯 What I'm Working On
 
 - 🚀 Building scalable full-stack applications
-- 📚 Exploring advanced patterns in modern web development
+- 📚 Expanding practical skills in Linux, virtualization, Docker, networking and monitoring
+- 🛠️ Maintaining and improving a personal homelab (Proxmox, Ubuntu, Docker, reverse proxying, backups)
 - 🤝 Contributing to open-source projects
-- 💡 Writing technical content and documentation
 
 ---
 
@@ -96,6 +119,6 @@ A full-stack car service web app for booking workshop appointments, browsing aut
 
 ### ⭐ If you find my work interesting, feel free to star my repositories!
 
-*Last updated: April 2026*
+*Last updated: August 2026*
 
 </div>
