@@ -6,9 +6,9 @@
 
 ## 🚀 About Me
 
-I'm a passionate full-stack developer who enjoys building scalable, user-centric web applications and understanding the infrastructure they run on. I focus on modern web development while keeping an eye on reliability, observability and maintainability.
+I'm a passionate full-stack developer who enjoys building scalable, user-centric web applications and understanding the infrastructure they run on. I focus on modern web development while keeping a close eye on performance, maintainability, and developer experience.
 
-Alongside software development, I actively build and maintain a personal homelab where I work with Linux servers, virtualization, Docker, networking, reverse proxies, monitoring, backups and self-hosted services. I'm currently expanding my knowledge in Linux system administration, virtualization, Docker / Docker Compose, networking, monitoring & observability, self-hosted infrastructure and DevOps fundamentals.
+Alongside software development, I actively build and maintain a personal homelab where I work with Linux servers, virtualization, Docker, networking, reverse proxies, monitoring, backups and self-hosted services.
 
 ---
 
@@ -53,9 +53,18 @@ Alongside software development, I actively build and maintain a personal homelab
 ## 📌 Featured Projects
 
 ### 🔧 [Proxmox Docker Homelab](https://github.com/ArtemSharaievskyi/proxmox-docker-homelab)
-A self-hosted infrastructure lab built on Proxmox VE and Ubuntu Server, focused on Linux administration, containerization, networking, monitoring and service reliability. The environment runs Docker-based services including Portainer, Uptime Kuma, Prometheus (with Node Exporter), Grafana, Nginx Proxy Manager and Nextcloud with persistent storage, reverse proxying, local HTTPS (private CA), monitoring and backup/recovery workflows.
+A self-hosted infrastructure lab built on Proxmox VE and Ubuntu Server, focused on Linux administration, containerization, networking, monitoring and service reliability. The environment runs Docker containers and observability workloads in a resilient homelab setup.
 
 **Tech:** Proxmox VE • Ubuntu Server • Linux • Docker • Docker Compose • Prometheus • Grafana • Nginx Proxy Manager • Nextcloud • MariaDB • Redis
+
+---
+
+### 🏗️ [NEUSTAND](https://github.com/ArtemSharaievskyi/neustand)
+A responsive German-language website for property services, with a contact form that validates file uploads on the server and sends inquiries through Resend. The project demonstrates a standalone Linux deployment behind nginx, managed by systemd, with versioned releases, health checks, and rollback.
+
+**Tech:** Next.js (App Router) • React • TypeScript • Tailwind CSS • Resend • Linux • nginx • systemd
+
+[Interface tour](https://github.com/ArtemSharaievskyi/neustand#interface-tour) • [System integration](https://github.com/ArtemSharaievskyi/neustand#systemintegration)
 
 ---
 
@@ -75,7 +84,7 @@ It demonstrates production-ready web development with contemporary tech, combini
 ---
 
 ### 🔧 [Car Service](https://github.com/ArtemSharaievskyi/car-service)
-A full-stack car service web app for booking workshop appointments, browsing auto parts, managing a cart, and checking out with Stripe. Features a complete e-commerce experience integrated with several services.
+A full-stack car service web app for booking workshop appointments, browsing auto parts, managing a cart, and checking out with Stripe. Features a complete e-commerce experience integrated with secure payments and a streamlined service workflow.
 
 **Tech:** Next.js • JavaScript • Tailwind CSS • Prisma • React • PostgreSQL • Stripe Checkout • Resend • Zod
 
