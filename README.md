@@ -1,21 +1,14 @@
-# Artem Sharaievskyi
+# 👋 Hey there! I'm Artem Sharaievskyi
 
-**Full-stack developer · Custom websites for service businesses**
+**Full-Stack Developer | Web Engineer | Linux & Homelab Enthusiast**
 
-I build websites for local businesses in Germany. I develop the interface and inquiry forms, deploy each site and keep it running.
+---
 
-## Selected websites
+## 🚀 About Me
 
-| [Haus & Garten Service](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/haus-garten.md) | [NEUSTAND](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/neustand.md) |
-| --- | --- |
-| [![Haus & Garten Service homepage with garden care and contact options](https://raw.githubusercontent.com/ArtemSharaievskyi/ArtemSharaievskyi/main/work/haus-garten.jpg)](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/haus-garten.md) | [![NEUSTAND homepage with property services and an inquiry button](https://raw.githubusercontent.com/ArtemSharaievskyi/ArtemSharaievskyi/main/work/neustand.jpg)](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/neustand.md) |
-| **Client project** · Web developer | **My business** · Owner and developer |
-| A client in Gießen commissioned a site where customers can request several services in one message. | I built a website for my property services business where customers can send job details and photos together. |
-| [Case study →](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/haus-garten.md) | [Case study →](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/neustand.md) |
+I'm a passionate full-stack developer who enjoys building scalable, user-centric web applications and understanding the infrastructure they run on. I focus on modern web development while keeping a close eye on performance, maintainability, and developer experience.
 
-## About me
-
-I work with TypeScript, React and Next.js. I also run a Linux homelab where I test deployments, backups and recovery.
+Alongside software development, I actively build and maintain a personal homelab where I work with Linux servers, virtualization, Docker, networking, reverse proxies, monitoring, backups and self-hosted services.
 
 ---
 
@@ -57,12 +50,28 @@ I work with TypeScript, React and Next.js. I also run a Linux homelab where I te
 
 ---
 
-## Other projects
+## 📌 Featured Projects
 
 ### 🔧 [Proxmox Docker Homelab](https://github.com/ArtemSharaievskyi/proxmox-docker-homelab)
 A self-hosted infrastructure lab built on Proxmox VE and Ubuntu Server, focused on Linux administration, containerization, networking, monitoring and service reliability. The environment runs Docker containers and observability workloads in a resilient homelab setup.
 
 **Tech:** Proxmox VE • Ubuntu Server • Linux • Docker • Docker Compose • Prometheus • Grafana • Nginx Proxy Manager • Nextcloud • MariaDB • Redis
+
+---
+
+### 🌿 [Haus & Garten Service](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/haus-garten.md)
+A German-language website I built for a client in Gießen. Customers can select several services and send one request by WhatsApp or email.
+
+**Tech:** Next.js • React • TypeScript
+
+---
+
+### 🏗️ [NEUSTAND](https://github.com/ArtemSharaievskyi/neustand)
+A responsive German-language website for property services, with a contact form that validates file uploads on the server and sends inquiries through Resend. The project demonstrates a standalone Linux deployment behind nginx, managed by systemd, with versioned releases, health checks, and rollback.
+
+**Tech:** Next.js (App Router) • React • TypeScript • Tailwind CSS • Resend • Linux • nginx • systemd
+
+[Case study · My own business](https://github.com/ArtemSharaievskyi/ArtemSharaievskyi/blob/main/work/neustand.md) • [Interface tour](https://github.com/ArtemSharaievskyi/neustand#interface-tour) • [System integration](https://github.com/ArtemSharaievskyi/neustand#systemintegration)
 
 ---
 
@@ -126,6 +135,6 @@ A full-stack car service web app for booking workshop appointments, browsing aut
 
 ### ⭐ If you find my work interesting, feel free to star my repositories!
 
-*Updated in December 2026*
+*Last updated: August 2026*
 
 </div>
